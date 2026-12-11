@@ -8,8 +8,6 @@ services:
 
   app:
     build: .
-    ports:
-      - "8788:3000"
     restart: unless-stopped
     environment:
       # Default archive.org account (optional). If set, visitors can leave the
